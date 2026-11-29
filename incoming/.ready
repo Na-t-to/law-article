@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-official-followups-20261129.js",
+      "sha256": "d5469432c0904d6310323d2965a58b303d91b2f3a7ff1544e756c18dc874f794"
+    },
+    {
+      "path": "data/sources-official-followups-20261129.js",
+      "sha256": "6870fc408e5b99febc8aa9b3259c79ed9667ed1e8556ab27f4a9288313d0ca6a"
+    }
+  ]
+}
