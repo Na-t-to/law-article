@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-probation-volunteer-workplace-20261130.js",
+      "sha256": "cab1ec4088b51bc10c1e979cdd6963411911d5f1a47738d5734108768ba9dbfb"
+    },
+    {
+      "path": "data/reforms-probation-volunteer-workplace-20261130.js",
+      "sha256": "056ae7d175b00172152cfde9e1b4f889526ed528c7f19954121d760f1211ad76"
+    },
+    {
+      "path": "data/sources-probation-volunteer-workplace-20261130.js",
+      "sha256": "470179515c0483a47ad0b79a519549abf8872b78401b8f91c9e994f958b0fa4e"
+    }
+  ]
+}
