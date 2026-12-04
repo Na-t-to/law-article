@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-weekly-ai-code-operations-20261204.js",
+      "sha256": "c89db40b54557e14fd989e8ddbb120ffda9f01b91a2d888841825123a47f6f8c"
+    },
+    {
+      "path": "data/sources-weekly-ai-code-operations-20261204.js",
+      "sha256": "ce4eff61ccf387b9787392b4b959a5668bdae55fea64423e13053de230fc68f4"
+    },
+    {
+      "path": "data/updates-weekly-ai-code-operations-20261204.js",
+      "sha256": "af95df4552d048c2fc55bab6cbecd9502a570a5fa703af564ce5dc905aadb2b6"
+    }
+  ]
+}

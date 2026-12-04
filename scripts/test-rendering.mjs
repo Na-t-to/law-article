@@ -421,6 +421,11 @@ test("every article renders each explicit related topic without inventing an iss
   for (const article of data.ARTICLE_DATA) {
     const result = records.get(`article.html?id=${encodeURIComponent(article.id)}`);
     const shelf = result.content.match(/<div class="related-shelf">([\s\S]*?)<\/div>/)?.[1];
+    if (article.relatedTopics.length === 0) {
+      assert.equal(shelf, undefined, `${article.id}: empty related shelf`);
+      assert.ok(!result.content.includes("<h2>関連するテーマ・論点</h2>"), `${article.id}: empty related heading`);
+      continue;
+    }
     assert.ok(typeof shelf === "string", `${article.id}: missing related shelf`);
     for (const slug of article.relatedTopics) {
       assert.ok(shelf.includes(`href="topics/${slug}.html`), `${article.id}: omitted explicit related topic ${slug}`);
