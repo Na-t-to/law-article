@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-uk-adequacy-consultation-20261204.js",
+      "sha256": "9dc9be0d30d62a2c4674c77973e8e3beeca2baab1e1f9354d20debdc3481b0a6"
+    },
+    {
+      "path": "data/reforms-uk-adequacy-consultation-20261204.js",
+      "sha256": "1a9ee1f12fbda68d24d2465c3094a4b62f2d2168d9ead00bfb7af7af2c5f9c9b"
+    },
+    {
+      "path": "data/sources-uk-adequacy-consultation-20261204.js",
+      "sha256": "42e74c0e8e14d77e580b290924021d47d74a83ca3bb4a40e60b417c645eee4c6"
+    }
+  ]
+}
