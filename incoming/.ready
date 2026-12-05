@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-bailiff-fees-20261205.js",
+      "sha256": "5107802ab48273cced6fb1d272ffc7a1f56634c5bc0e7a607d1804b78cd6f780"
+    },
+    {
+      "path": "data/reforms-bailiff-fees-20261205.js",
+      "sha256": "9297a496b3a682139dd5a984f21cfcade168cbbdbb36fb082bd069e57a130eae"
+    },
+    {
+      "path": "data/sources-bailiff-fees-20261205.js",
+      "sha256": "3dc227c13c778a8722aeadc65983913c5b19b5c7d6817b38faa5c99453f6b111"
+    }
+  ]
+}
