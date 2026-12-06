@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-fsa-startup-lending-20261206.js",
+      "sha256": "aa86f1b8bdd99b8adabcb6915a96bb1650f93ba9d764654462086c694df4350d"
+    },
+    {
+      "path": "data/sources-fsa-startup-lending-20261206.js",
+      "sha256": "f61bc4a328ccf309728973b5f5a1ad385da00dd8a83b16ff08c058b491bbd930"
+    }
+  ]
+}
