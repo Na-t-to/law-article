@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-supplement-food-proposals-20261207.js",
+      "sha256": "3be297ad20c9afeeeb6a12568ca17f8a17ba7fdc071c7754ef3a4e6129326691"
+    },
+    {
+      "path": "data/reforms-supplement-food-proposals-20261207.js",
+      "sha256": "d62e4a26febfce9915fc832686b43657fd4a872b502e1d3972a823bd723b0a23"
+    },
+    {
+      "path": "data/sources-supplement-food-proposals-20261207.js",
+      "sha256": "7c050704e96fcb8d2c2c709be079f85f4b3fb49a2dd0230bbd4be043f10282ea"
+    }
+  ]
+}
