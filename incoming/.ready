@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-cfa-dbs-alternative-guideline-20261210.js",
+      "sha256": "816fe640a277a68da38b12625dbdc8c5ab8fd6b9d52872f021ae14727f2010df"
+    },
+    {
+      "path": "data/sources-cfa-dbs-alternative-guideline-20261210.js",
+      "sha256": "433aabc7c138952e090dc526f14cc68dacbdf684b10b99ea084814200c8c4926"
+    }
+  ]
+}
