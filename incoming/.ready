@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-weekly-ppc-processor-contracts-20261211.js",
+      "sha256": "56f62aed395686ad09aeca94012fefac1c92feaa5d65741f42d5c49a67d87fea"
+    },
+    {
+      "path": "data/sources-weekly-ppc-processor-contracts-20261211.js",
+      "sha256": "284c10e7a803b305632ec9fa37cecd7397088ba9baec2cef983ec25111e3932b"
+    }
+  ]
+}
