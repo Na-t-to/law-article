@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-beneficial-ownership-enactment-20261215.js",
+      "sha256": "9e1e571ea4785e0b6c76424871d792e85006b0856c26c8ba6603406537225428"
+    },
+    {
+      "path": "data/reforms-beneficial-ownership-enactment-20261215.js",
+      "sha256": "226f1a8588b0990632c2bc813c0122887ec823d6f61f369adc3e122759fb895b"
+    },
+    {
+      "path": "data/sources-beneficial-ownership-enactment-20261215.js",
+      "sha256": "57b5fabfb78a5225f445d44aeadaee27f5e9439e2c36b6bc76f919c4ed0eb6d0"
+    }
+  ]
+}
