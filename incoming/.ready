@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-domestic-representative-reporting-20261221.js",
+      "sha256": "9ed781c53e6061a73aa911a7fdbb62b321a4a8d9636c7d628bda9cdd2c16c28b"
+    },
+    {
+      "path": "data/reforms-domestic-representative-reporting-20261221.js",
+      "sha256": "2470d200e6426a9b095e8e685bea8903428ff68ac514d35af4127c386790ef74"
+    },
+    {
+      "path": "data/sources-domestic-representative-reporting-20261221.js",
+      "sha256": "313b840e03af02f1da73add463e9d0460a5758e08dcfa1f0fb1e01056cc28b48"
+    }
+  ]
+}
