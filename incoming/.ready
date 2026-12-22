@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-will-probate-20261222.js",
+      "sha256": "e72cdc888ac822f6fc88cdd3b7bcd4dadf0e48599b2b78393b71fc0720282e2a"
+    },
+    {
+      "path": "data/reforms-will-probate-20261222.js",
+      "sha256": "5dbce43d10f583029678f34c9651f268b8668c06e507658e867e4c3951bbe53c"
+    },
+    {
+      "path": "data/sources-will-probate-20261222.js",
+      "sha256": "1888e4855472713a74c5904a8ce1d9287c41789e11ce9eae18e18ac1cd0401f4"
+    }
+  ]
+}
