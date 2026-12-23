@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-official-20261223.js",
+      "sha256": "7543ec49a28bf60d9feae3498d4c3de017c8951e483bfaf8360b2aea270ad34e"
+    },
+    {
+      "path": "data/reforms-official-20261223.js",
+      "sha256": "7940a2b43a50ac673c9b4157b755ec8e8f4cf7d4051ff61cde4e3fac460b4d0e"
+    },
+    {
+      "path": "data/sources-official-20261223.js",
+      "sha256": "37c2c7017b1ff1d2cd6d222dd78169813ef1c9a7ecf71aa818addb3bb91e9f97"
+    }
+  ]
+}
