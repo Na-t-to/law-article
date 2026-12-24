@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-battery-bgm-20261224.js",
+      "sha256": "e7752e85d27e1003303daf303e9adecb82e2177d786c360972777d1e385b2bd9"
+    },
+    {
+      "path": "data/reforms-battery-bgm-20261224.js",
+      "sha256": "c4568a226163ce0887ff5135de0d95acff9cc5985a6b8ca71e0252afbc2d5c4d"
+    },
+    {
+      "path": "data/sources-battery-bgm-20261224.js",
+      "sha256": "d8c35c257141bde5b2b137599d2c6919b86fd236be350892de912d6ea723abad"
+    }
+  ]
+}
