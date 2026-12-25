@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-space-dbs-stamp-20261225.js",
+      "sha256": "44f663a5a67441649be0d479ff981ab47902b153dab9cfe085c2aac1fc3bde2b"
+    },
+    {
+      "path": "data/sources-space-dbs-stamp-20261225.js",
+      "sha256": "cfca5afc94f77592d8f9d8355dd4bb988f7b9716247666e1805049dfe13e2930"
+    }
+  ]
+}
