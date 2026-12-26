@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-financial-statements-20261226.js",
+      "sha256": "bff1668fb50d08c2f71ae9848cc38dd23d7ac6ce8f356d1a4ba9a1e65ae13e29"
+    },
+    {
+      "path": "data/reforms-financial-statements-20261226.js",
+      "sha256": "974a0b93d031e1429771db245fd072927b350a2ee7c41065315239f68bc34bd0"
+    },
+    {
+      "path": "data/sources-financial-statements-20261226.js",
+      "sha256": "54ea875cb35fb065498d3b358815cf4b035987d67dd6375b5304a0e3ee700316"
+    }
+  ]
+}
