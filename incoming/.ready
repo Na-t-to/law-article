@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-dbs-support-20261227.js",
+      "sha256": "9d7ea726d94a2d1a90c993e952cccf802642320250b29dbdb9de7eb349c38af9"
+    },
+    {
+      "path": "data/sources-dbs-support-20261227.js",
+      "sha256": "fb99e2b17f3374eb9c9da03ea1f9473dc82c00335f31dd4a987235997f5ca78b"
+    }
+  ]
+}
