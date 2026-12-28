@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-art-depreciation-cryptrec-20261228.js",
+      "sha256": "1fc118f5331aed6f8a9c68091e07f7c0a6528ca2dc1c13b1699c473c8e0bb227"
+    },
+    {
+      "path": "data/reforms-art-depreciation-cryptrec-20261228.js",
+      "sha256": "91b0d3146a4e0f73f2a9fb1dde2ed83a215ce56209e5576caae02717b8d5ef17"
+    },
+    {
+      "path": "data/sources-art-depreciation-cryptrec-20261228.js",
+      "sha256": "5cb467fe813560f792935b8e31722eb7d77ee92a939abc0e0a0d95f291b3d729"
+    }
+  ]
+}
