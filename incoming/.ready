@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-rent-gi-recycling-20261229.js",
+      "sha256": "2b8c79a8239a9b58aabea0f16f7e8924f231c59f66a93caf0b21bfe6d8ca68f9"
+    },
+    {
+      "path": "data/reforms-rent-gi-recycling-20261229.js",
+      "sha256": "62d58cc230abd2ca64a155d34f16be009ad9be661c420bbc715f6b90d118430e"
+    },
+    {
+      "path": "data/sources-rent-gi-recycling-20261229.js",
+      "sha256": "f2608e46fb810996c42ef76ad1f46a7c825b5ebf411a8d5f3cf5c0d022f9e305"
+    }
+  ]
+}
