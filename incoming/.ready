@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-succession-portability-20261230.js",
+      "sha256": "f0a0e8ca95cc21e50e45ae4f11e0234210d558d0f076950922d96df5fcf2a3d3"
+    },
+    {
+      "path": "data/reforms-succession-portability-20261230.js",
+      "sha256": "c6a5c074a4e4c6f93aefee11fb510bb53c960968508573259fb82c7122ae9aee"
+    },
+    {
+      "path": "data/sources-succession-portability-20261230.js",
+      "sha256": "f910a7c710b9be61f3292efefa4ebe762c7e68241c99d235e9a6a48f87985ef1"
+    }
+  ]
+}
