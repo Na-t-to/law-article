@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/reforms-weekly-eia-20270101.js",
+      "sha256": "2d5415c70d7fd743f146e8a9c34caa029cde9f3e134ea2cb01ec8c1c1ab1304a"
+    },
+    {
+      "path": "data/sources-weekly-eia-20270101.js",
+      "sha256": "d5414e1cc10dade78571b3c45d1cf2e4769a6b8d0de60459ac76364dc586e21f"
+    },
+    {
+      "path": "data/topics-weekly-eia-20270101.js",
+      "sha256": "6333469eecb9c7edc4b0aeedf7c3a8de6bd25fb51f6b1842e7637d572a38b686"
+    }
+  ]
+}
