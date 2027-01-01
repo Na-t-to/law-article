@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-nta-reporting-recovery-audit-20270101.js",
+      "sha256": "d522cf0efc23ec3ab25be42cd8ce1c965f2496730a38f771d7e99b94a9d22ed4"
+    },
+    {
+      "path": "data/sources-nta-reporting-recovery-audit-20270101.js",
+      "sha256": "3a861610699465c3ef32c21400374dd1fcf90ea8caf679c8175f5733641bcd50"
+    }
+  ]
+}
