@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/articles-trust-tax-audit-20270102.js",
+      "sha256": "ec2273bc2e8d2265e4710b9bdfa099161da446fb094d76a56cd7db4544429cbc"
+    },
+    {
+      "path": "data/reforms-trust-tax-audit-20270102.js",
+      "sha256": "581023293a6dd8aa1fe993707c2772badfdfaf741c828c5ef059dc30f280d5f9"
+    },
+    {
+      "path": "data/sources-trust-tax-audit-20270102.js",
+      "sha256": "8d19300c50e1746af1450e3e1f8249895fa83d6462f6e70a1ced683f6524241c"
+    }
+  ]
+}
