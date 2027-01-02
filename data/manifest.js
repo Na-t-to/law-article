@@ -170,3 +170,5 @@ window.LAW_INDEX_DATA_FILES = Object.freeze({...window.LAW_INDEX_DATA_FILES,arti
 window.LAW_INDEX_DATA_FILES = Object.freeze({...window.LAW_INDEX_DATA_FILES,reforms:Object.freeze([...window.LAW_INDEX_DATA_FILES.reforms,"reforms-weekly-eia-20270101.js?v=1"]),sources:Object.freeze([...window.LAW_INDEX_DATA_FILES.sources,"sources-weekly-eia-20270101.js?v=1"]),topics:Object.freeze([...window.LAW_INDEX_DATA_FILES.topics,"topics-weekly-eia-20270101.js?v=1"])});
 
 window.LAW_INDEX_DATA_FILES = Object.freeze({...window.LAW_INDEX_DATA_FILES,sources:Object.freeze([...window.LAW_INDEX_DATA_FILES.sources,"sources-weekly-architects-link-20270101.js?v=1"])});
+
+window.LAW_INDEX_DATA_FILES = Object.freeze({...window.LAW_INDEX_DATA_FILES,articles:Object.freeze([...window.LAW_INDEX_DATA_FILES.articles,"articles-trust-tax-audit-20270102.js?v=1"]),reforms:Object.freeze([...window.LAW_INDEX_DATA_FILES.reforms,"reforms-trust-tax-audit-20270102.js?v=1"]),sources:Object.freeze([...window.LAW_INDEX_DATA_FILES.sources,"sources-trust-tax-audit-20270102.js?v=1"])});
